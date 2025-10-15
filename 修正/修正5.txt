@@ -1,0 +1,5 @@
+-About Our Serviceセクション～How are we different?セクション間、How are we different?セクション～Portfolioセクション間にあるしょぼいドライバーを削除しPortfolioセクション～Pricing Plansセクション間にある派手な法のドライバーに置き換えること
+-Portfolio,Pricing Plansセクション全体を画像で埋めること
+ドライバーと重なる形でいい
+-Pricing Plansセクションのplanがカーソルを置かれても光らなくなった
+最初と同じようにカーソルが置かれた際にSimple Mix Plan、Balance Mix Plan、Complete Mix Planの背景と枠がそれぞれネオンカラーに光るように設定しなおすこと

@@ -1,0 +1,68 @@
+- 社名は"Null Sound"ではなく"Null.Sounds"なのですべて書き換えること
+
+- プランは下記の通りに設定し、再度デザインをやり直すこと
+*Simple Mix Plan*
+弾き語り、お試し作品など
+シンプルな楽曲に
+￥2500
+ピッチ補正、簡易的なマスタリング
+
+*Balance Mix Plan*
+コスパ重視でより高い完成度を
+目指したい方へ
+￥5000
+ピッチ補正、ハモリ生成、高度なマスタリング
+
+*Complete Mix Plan*
+Null.Soundsのすべてを
+あなたの作品へ
+Complete Mix Plan
+￥8000
+ピッチ補正、ハモリ生成、高度なエフェクト加工、高度なマスタリング、最優先納品
+
+-About Our Serviceの下にさらに”How are we different?”項目を追加し、小タイトルを先頭に記載したあとにその下に下記3つを他のサービスとの違いとして挙げて追加すること
+下記３つのセールスポイントは”About Our Service”と同じように横並びにすること
+
+Null.Soundsと他のMixerは何が違う
+のでしょうか？
+
+*独自性の高いMixing*
+Null.Soundsは独学で海外Mixer
+の技術を中心に取り入れているた
+め他とは異なるオリジナリティの
+あるMixingを可能としています。
+安定感より躍動感のある挑戦的な
+作品作りを求めている方に特にお
+すすめです。
+
+*自由度の高い期限設定*
+大切な記念日に作品を投稿したいです
+か？
+Null.Soundsは最短1日～納期設定可能で
+す。また余裕をもって納期設定していただければ
+複数回のリテイクも可能ですので安心して
+お任せすることができます。
+
+*綿密なヒアリング*
+Null.Soundsはあなたの作品に全力で向き
+合うためにあなたが満足いくまで細部ま
+でヒアリングを行います。
+あなたの希望や疑問点どのようなことで
+もお気軽にお話しください。
+Discordでの通話を通したヒアリングも
+可能です。
+
+各種SNSのリンクを下記に設定すること
+X:https://x.com/Null_Sounds
+tiktok:https://lite.tiktok.com/t/ZSH72DdcV6Wxe-IYaue/
+instagram:https://www.instagram.com/null_sounds/
+
+-Contact Usの説明文を下記に変更すること
+ご質問は無料で受け付けております
+またご依頼なしでもご相談可能ですので
+どのような内容でもお気軽にお問い合わせください
+
+-最下部の問い合わせフォームを削除し、”お問い合わせ”ボタンを設定し下記のURLをリンクすること
+https://docs.google.com/forms/d/e/1FAIpQLSfZ6Ol8HZ1Lmi5nkcJtTSfDDhi4FRx9AUQJrCjJobK8cVSmUA/viewform?usp=dialog
+
+
